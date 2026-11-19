@@ -1,0 +1,46 @@
+﻿@page "/"
+@using ClassExampleController
+@rendermode RenderMode.InteractiveServer
+@inject NavigationManager NavigationManager
+@inject LoginController LoginController
+
+<PageTitle>Home</PageTitle>
+
+<h1>Hello, world!</h1>
+
+Welcome to your new app.
+
+<br>
+
+<label>Username:</label>
+<input @bind-value="@this.Username" />
+<br>
+<label>Password</label>
+<input type="password" @bind-value="@this.Password" />
+<br />
+<button onclick="@this.LoginClick" >Login</button>
+<label>@this.LoginMessage</label>
+
+@code
+{
+    private string Username { get; set; } = string.Empty;
+
+    private string Password { get; set; } = string.Empty;
+
+    private string LoginMessage { get; set; } = string.Empty;
+
+    private void LoginClick()
+    {
+        var result = LoginController.Login(this.Username, this.Password);
+        if (result)
+        {
+            NavigationManager.NavigateTo(@"\MainView");
+        }
+        else
+        {
+            this.Username = string.Empty;
+            this.Password = string.Empty;
+            this.LoginMessage = "Login incorrecto";
+        }
+    }
+}

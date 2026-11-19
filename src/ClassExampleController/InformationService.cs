@@ -49,5 +49,27 @@ namespace ClassExampleController
         /// The users.
         /// </value>
         public List<User> Users { get; set; }
+
+        /// <summary>
+        /// Gets the user notifications.
+        /// </summary>
+        /// <returns></returns>
+        public string[] GetUserNotifications()
+        {
+            var result = new string[5];
+            if (CurrentUser!.BirthDate != DateTime.Today)
+            {
+                result[0] = "Salado no es su cumpleanios";
+            }
+            else
+            {
+                result[0] = "Felicidades hoy es su cumpleanios";
+            }
+
+            result[1] = "notificacion 2";
+            result[2] = "notificacion 3";
+
+            return result;
+        }
     }
 }

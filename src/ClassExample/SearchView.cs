@@ -66,7 +66,7 @@ namespace ClassExample
                                 element.Name,
                                 element.LastName,
                                 element.Email, 
-                                element.Number,
+                                element.Number!,
                                 element.Username,
                                 element.BirthDate ?? DateTime.MinValue);
 

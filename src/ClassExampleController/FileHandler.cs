@@ -20,7 +20,7 @@ namespace ClassExampleController
         {
             if (string.IsNullOrEmpty(filename) || !File.Exists(filename))
             {
-                return null;
+                return new List<T>();
             }
 
             var data = new List<T>();
@@ -30,7 +30,7 @@ namespace ClassExampleController
             {
                 var lineElements = lines[i].Split(',');
                 var newElement = Activator.CreateInstance(typeof(T), lineElements);
-                data.Add((T)newElement);
+                data.Add((T)newElement!);
             }
 
             return data;

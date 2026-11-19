@@ -29,6 +29,25 @@ namespace ClassExample
                 this.LblInfo.Text = $"{this.InformationService.CurrentUser.Name} {Environment.NewLine}" +
                     $"{this.InformationService.CurrentUser.LastName}, {Environment.NewLine}" +
                     $"{this.InformationService.CurrentUser.Number} {Environment.NewLine}";
+
+
+                this.GetNotifications();
+            }
+        }
+
+        private void GetNotifications()
+        {
+            //currentUser.getDAte()
+            this.LstViewNotifications.Items.Clear();
+            this.LstViewNotifications.Columns.Clear();
+            this.LstViewNotifications.Columns.Add("Notifications");
+            this.LstViewNotifications.Columns[0].Width = this.LstViewNotifications.Width;
+
+            var notifications = this.InformationService.GetUserNotifications();
+
+            foreach (var notification in notifications)
+            {
+                this.LstViewNotifications.Items.Add(new ListViewItem(notification));
             }
         }
 

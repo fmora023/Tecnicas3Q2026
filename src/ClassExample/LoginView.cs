@@ -1,4 +1,5 @@
 using ClassExampleController;
+using ClassExampleModels.Enums;
 using System.ComponentModel;
 
 namespace ClassExample
@@ -37,7 +38,7 @@ namespace ClassExample
             if (result)
             {
                 if (this.LoginController.InformationService.CurrentUser != null && 
-                    this.LoginController.InformationService.CurrentUser.Role == ClassExampleModels.Enums.Role.User)
+                    this.LoginController.InformationService.CurrentUser.Role == Role.User)
                 {
                     MessageBox.Show("Exito!! usuario comun.", "Login Success");
                 }

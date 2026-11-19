@@ -21,7 +21,7 @@
             else if (number.StartsWith('+'))
             {
                 var parts = number.Split(' ');
-                this.Code = int.Parse(parts[0].Substring(1));
+                this.Code = int.Parse(parts[0][1..]);
                 this.NumberData = int.Parse(parts[1]);
             }
             else

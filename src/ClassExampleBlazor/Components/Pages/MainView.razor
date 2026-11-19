@@ -1,0 +1,13 @@
+﻿@page "/MainView"
+@using ClassExampleController
+@inject InformationService InformationService
+
+<h3>MainView</h3>
+
+<h1>Hola estamos aqui.</h1>
+
+<label> hola!! @this.InformationService.CurrentUser!.Name</label>
+
+@code {
+
+}

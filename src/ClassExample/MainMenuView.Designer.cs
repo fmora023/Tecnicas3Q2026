@@ -34,6 +34,7 @@
             BtnUpdateContact = new Button();
             LblWelcome = new Label();
             LblInfo = new Label();
+            LstViewNotifications = new ListView();
             SuspendLayout();
             // 
             // BtnSearch
@@ -91,11 +92,21 @@
             LblInfo.TabIndex = 5;
             LblInfo.Text = "label2";
             // 
+            // LstViewNotifications
+            // 
+            LstViewNotifications.Location = new Point(373, 231);
+            LstViewNotifications.Name = "LstViewNotifications";
+            LstViewNotifications.Size = new Size(415, 172);
+            LstViewNotifications.TabIndex = 6;
+            LstViewNotifications.UseCompatibleStateImageBehavior = false;
+            LstViewNotifications.View = View.Details;
+            // 
             // MainMenuView
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
+            Controls.Add(LstViewNotifications);
             Controls.Add(LblInfo);
             Controls.Add(LblWelcome);
             Controls.Add(BtnUpdateContact);
@@ -116,5 +127,6 @@
         private Button BtnUpdateContact;
         private Label LblWelcome;
         private Label LblInfo;
+        private ListView LstViewNotifications;
     }
 }

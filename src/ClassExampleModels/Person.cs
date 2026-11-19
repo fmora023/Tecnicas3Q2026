@@ -43,6 +43,6 @@
         /// <value>
         /// The number.
         /// </value>
-        public Number Number { get; set; }
+        public Number? Number { get; set; }
     }
 }

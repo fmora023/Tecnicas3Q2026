@@ -111,7 +111,7 @@ namespace ClassExampleModels
             
             var result = new List<int>();
 
-            var cleanContact = contacts.Substring(1, contacts.Length - 2);
+            var cleanContact = contacts[1..^1];
             var contactList = cleanContact.Split(';');
 
             foreach (var contact in contactList)
