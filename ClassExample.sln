@@ -11,6 +11,10 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClassExampleController", "s
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClassExampleBlazor", "src\ClassExampleBlazor\ClassExampleBlazor.csproj", "{4BC9AF3F-7481-4BAC-82AB-1DB00ADAC3A0}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "test", "test", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClassExampleControllerTest", "test\ClassExampleControllerTest\ClassExampleControllerTest.csproj", "{BCAA78F1-6F6D-4118-ACE2-5D3A37186ED7}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -33,9 +37,16 @@ Global
 		{4BC9AF3F-7481-4BAC-82AB-1DB00ADAC3A0}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{4BC9AF3F-7481-4BAC-82AB-1DB00ADAC3A0}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{4BC9AF3F-7481-4BAC-82AB-1DB00ADAC3A0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BCAA78F1-6F6D-4118-ACE2-5D3A37186ED7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BCAA78F1-6F6D-4118-ACE2-5D3A37186ED7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BCAA78F1-6F6D-4118-ACE2-5D3A37186ED7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BCAA78F1-6F6D-4118-ACE2-5D3A37186ED7}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{BCAA78F1-6F6D-4118-ACE2-5D3A37186ED7} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {7ABF8842-1E70-4F8F-9960-6DEB05B6ACBA}
